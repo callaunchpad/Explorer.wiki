@@ -1,4 +1,4 @@
-Proposed architecture.
+[Deprecated, we are moving to Object-oriented] Proposed architecture.
 
 ```python3
 trajectories = []
